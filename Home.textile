@@ -1,0 +1,1 @@
+Just added output to .stl (what 3D printers need) to "https://stemkoski.github.io/Three.js/Graphulus-Surface.html":https://stemkoski.github.io/Three.js/Graphulus-Surface.html
