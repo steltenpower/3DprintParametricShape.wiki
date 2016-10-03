@@ -1,1 +1,7 @@
 Just added output to .stl (what 3D printers need) to "https://stemkoski.github.io/Three.js/Graphulus-Surface.html":https://stemkoski.github.io/Three.js/Graphulus-Surface.html
+
+Used "https://github.com/envisprecisely/THREE2STL":https://github.com/envisprecisely/THREE2STL to give an .stl download on pressing a shortcut key (better move it to menu instead)
+
+Let's see if this can work on Github Pages
+
+Don't forget to mention the software that closes up topologically open designs named ...
